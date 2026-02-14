@@ -1,0 +1,42 @@
+-- Create a database
+CREATE DATABASE SchoolDB;
+
+-- Use the database
+USE SchoolDB;
+
+-- Create a table
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    FirstName VARCHAR(50),
+    LastName VARCHAR(50),
+    Age INT,
+    Grade VARCHAR(10)
+);
+
+-- Insert data into table
+INSERT INTO Students (StudentID, FirstName, LastName, Age, Grade) VALUES
+(1, 'John', 'Smith', 15, '10th'),
+(2, 'Emma', 'Johnson', 16, '11th'),
+(3, 'Liam', 'Brown', 14, '9th');
+
+-- View all records
+SELECT * FROM Students;
+
+-- Select specific columns
+SELECT FirstName, Grade FROM Students;
+
+-- Update a record
+UPDATE Students
+SET Age = 16
+WHERE StudentID = 1;
+
+-- Delete a record
+DELETE FROM Students
+WHERE StudentID = 3;
+
+-- Add a new column
+ALTER TABLE Students
+ADD Email VARCHAR(100);
+
+-- Drop the table
+-- DROP TABLE Students;
